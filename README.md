@@ -1,8 +1,8 @@
 # DEAD LETTER OFFICE
 
-![make.fun](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)
-![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/rizalarkana77/dead-letter-office/rank.svg)
-![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/rizalarkana77/dead-letter-office/reward.svg)
+[![make.fun](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![Rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/rizalarkana77/dead-letter-office/rank.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![Reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/rizalarkana77/dead-letter-office/reward.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
 
 Entry for the make.fun competition "The Hundred-Play Pitch Jam".
 
